@@ -1,0 +1,94 @@
+    body {
+        text-align: center;
+        background-color: pink;
+    }
+    
+    .btn {
+        height: 30vmin;
+        width: 30vmin;
+        border: 10px solid black;
+        border-radius: 20%;
+        margin: 2.5rem;
+    }
+    
+    .container {
+        display: flex;
+        justify-content: center;
+    }
+    
+    .one {
+        background-image: url('pic1.jpg');
+        background-size: cover;
+    }
+    
+    .two {
+        background-image: url('pic2.jpg');
+        background-size: cover;
+    }
+    
+    .three {
+        background-image: url('pic3.jpg');
+        background-size: cover;
+    }
+    
+    .four {
+        background-image: url('pic4.jpg');
+        background-size: cover;
+    }
+    
+    .flash {
+        background-image: url('flash.webp');
+    }
+    
+    .userFlash {
+        background-image: url('userFlash.jpg');
+    }
+    
+    p {
+        font-size: 2rem;
+    }
+    
+    #howBtn {
+        padding: 15px 30px;
+        margin: 10px 0;
+        font-size: 18px;
+        background-color: #d37482;
+        border: 2px solid black;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+    
+    #howBtn:hover {
+        background-color: black;
+        color: #d37482;
+    }
+    
+    #instructions {
+        display: none;
+        margin-top: 15px;
+        padding: 15px;
+        background-color: #fff0f5;
+        border: 2px dashed #ff69b4;
+        border-radius: 12px;
+        font-family: 'Segoe UI', sans-serif;
+        box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+    }
+    
+    #instructions h3 {
+        color: #c71585;
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+    
+    #instructions ol {
+        list-style-position: inside;
+        padding-left: 12px;
+        margin-left: 0;
+    }
+    
+    #instructions li {
+        margin-bottom: 6px;
+        font-size: 16px;
+        color: #444;
+    }

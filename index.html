@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Says Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1>" Simon Says Game "</h1>
+    <h2>Press any key to start the game!</h2>
+    <div class="container">
+        <div class="first">
+            <div class="btn one" type="button" id="one"></div>
+            <div class="btn two" type="button" id="two"></div>
+        </div>
+        <div class="second">
+            <div class="btn three" type="button" id="three"></div>
+            <div class="btn four" type="button" id="four"></div>
+        </div>
+    </div>
+    <p id="high">High Score: 0</p>
+    <button id="howBtn">How to Play</button>
+    <div id="instructions">
+        <h3>How to Play:</h3>
+        <ul>
+            <li>Press any key to start the game.</li>
+            <li>Watch the flashing button – it’s the game’s move.</li>
+            <li>Click the buttons in the same sequence.</li>
+            <li>With each level, the sequence gets longer.</li>
+            <li>Game ends if you make a mistake!</li>
+            <li>Try to beat your highest score.</li>
+        </ul>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
