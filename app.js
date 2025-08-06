@@ -10,14 +10,29 @@ let highScore = localStorage.getItem("highScore") || 0;
 
 let h2 = document.querySelector("h2");
 
-document.addEventListener("keypress", function() {
-    if (started == false) {
+// document.addEventListener("keypress", function() {
+//     if (started == false) {
+//         document.querySelector("body").style.backgroundColor = "pink";
+//         console.log("game started!");
+//         started = true;
+//         levelUp();
+//     }
+// });
+function startGame() {
+    if (!started) {
         document.querySelector("body").style.backgroundColor = "pink";
+        document.getElementById("startBtn").style.display = "none";
         console.log("game started!");
         started = true;
         levelUp();
     }
-});
+}
+
+//For desktop (keyboard)
+document.addEventListener("keypress", startGame);
+
+//For mobile (Start Button)
+document.getElementById("startBtn").addEventListener("click", startGame);
 
 function gameFLash(btn) {
     btn.classList.add("flash");
@@ -84,6 +99,7 @@ function reset() {
     gameSeq = [];
     userSeq = [];
     level = 0;
+    document.getElementById("startBtn").style.display = "inline-block";
 }
 
 document.getElementById("howBtn").addEventListener("click", function() {

@@ -48,7 +48,8 @@
         font-size: 2rem;
     }
     
-    #howBtn {
+    #howBtn,
+    #startBtn {
         padding: 15px 30px;
         margin: 10px 0;
         font-size: 18px;
@@ -59,7 +60,8 @@
         font-weight: bold;
     }
     
-    #howBtn:hover {
+    #howBtn:hover,
+    #startBtn:hover {
         background-color: black;
         color: #d37482;
     }
